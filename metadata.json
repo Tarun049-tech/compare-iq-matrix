@@ -1,0 +1,6 @@
+{
+  "name": "CompareIQ",
+  "description": "An AI-powered product comparison web application that lets users search, filter, select, and compare products side-by-side with an intelligent AI Score and sentiment analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
